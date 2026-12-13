@@ -1,0 +1,11 @@
+# bulk that is regenerated or re-downloaded (see AGENTS.md)
+__pycache__/
+assets/*/
+!assets/CREDITS.md
+episodes/*/renders/
+episodes/*/out/check/
+_shared/references/*/source.mp4
+_shared/references/*/sheet_*.jpg
+
+# third-party audio: the test episode borrows the first 10 s of a reference
+episodes/test-fake100/02_voice/voice.wav

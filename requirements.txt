@@ -1,0 +1,6 @@
+bpy==5.3.1
+opencv-python-headless
+numpy
+pillow
+librosa
+faster-whisper

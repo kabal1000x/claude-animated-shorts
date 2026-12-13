@@ -1,0 +1,20 @@
+{
+  "audio": "02_voice/voice.wav",
+  "words": "02_voice/words.json",
+  "shots": [
+    {"id": "s01", "end": 1.00, "in": null,
+     "what": "Grid room. Man behind a table holds a $1 bill in tweezers over a red tub; bleach bottle foreground left. Fast accelerating push-in to the bill touching the liquid."},
+    {"id": "s02", "end": 3.95, "in": {"type": "push", "dur": 0.23},
+     "what": "Underwater in the tub: bill hangs from tweezers, bubbles rise, slow push-in. Ink dissolves 2.2-3.7 s on 'until the ink dissolves'."},
+    {"id": "s03", "end": 5.35, "in": {"type": "whip", "dir": "up", "dur": 0.27},
+     "what": "Bill lifted out, blank and wet, in front of the man's chest; camera rises with it, then rushes in to the paper."},
+    {"id": "s04", "end": 8.20, "in": {"type": "dissolve", "dur": 0.13},
+     "what": "Macro of the blank paper fibres, slow drift ('special paper')."},
+    {"id": "s05", "end": 9.15, "in": {"type": "whip", "dir": "right", "dur": 0.27},
+     "what": "Close-up: man holds the blank bill beside his face and studies it, camera eases back ('hard to recreate')."},
+    {"id": "s06", "end": 10.00, "in": {"type": "flip", "dur": 0.23},
+     "what": "Underwater again: the blank pale-green bill hangs in the tub ('Once all the ink')."}
+  ],
+  "captions": ["They soak", "$1 bills", "in bleach", "until the", "ink dissolves", "And this is", "because real bills",
+               "are made", "from special paper", "that's hard", "to recreate", "Once all the"]
+}
